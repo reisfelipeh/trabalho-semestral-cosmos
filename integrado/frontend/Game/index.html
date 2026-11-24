@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="../Home/index.html"><img class="logo" src="../img/Logo.png" alt="Voltar para o início"></a>
+    </header>
+    <main>
+        <div id="niveis">
+            <button class="btnNivel" data-nivel="1">Fácil</button>
+            <button class="btnNivel" data-nivel="2">Médio</button>
+            <button class="btnNivel" data-nivel="3">Difícil</button>
+        </div>
+        <div id="placar"></div>
+        <div id="tempo">Tempo: 00:00</div>
+        <div id="tentativas">Tentativas: 0</div>
+        <div id="tabuleiro"></div>
+        <div id="rankingResultado"></div>
+        <div id="mensagemVitoria" class="escondido">
+            <p>Parabéns! Você encontrou todos os pares!</p>
+            <button id="btnJogarNovamente">Jogar novamente</button>
+        </div>
+    </main>
+    <script src="../js/api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 1vh;
+    background-color: rgb(248, 238, 182);
+    overflow: hidden;
+}
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(248, 238, 182);
+}
+
+header {
+    background-color: #ffc629;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    position: relative;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    height: 150px;
+}
+
+.login button {
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.login p{
+}
+
+svg{
+    height: 70px;
+}
+
+.logo {
+    width: 300px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+a {
+    margin: 20px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75px;
+    width: 200px;
+    font-size: 25px;
+    border-radius: 15px;
+    background-color: rgb(83, 133, 241);
+}
+
+.entrar{
+    width: 253px;
+}
+
+.animal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    width: 253px;
+    height: 253px;
+}
+
+p {
+    font-family: Fredoka;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+}
+/* Elementos adicionados para exibir usuario e ranking da API */
+main {
+    flex-direction: column;
+    gap: 22px;
+    padding: 25px 15px;
+}
+
+#areaUsuario, #areaRanking {
+    font-family: 'Fredoka', sans-serif;
+    text-align: center;
+    color: #333;
+}
+
+#areaRanking li {
+    margin: 6px 0;
+}

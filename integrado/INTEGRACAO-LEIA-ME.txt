@@ -1,0 +1,30 @@
+INTEGRACAO - JOGO DA MEMORIA
+
+ESTRUTURA
+- frontend: HTML, CSS e JavaScript original, agora consumindo a API.
+- backend: API Java Spring Boot original, com endpoint de login adicionado.
+
+ANTES DE EXECUTAR
+1. Configure e execute o banco PostgreSQL usando backend/banco projeto2 v3.sql.
+2. Confira usuario/senha em backend/src/main/resources/application.properties.
+3. Execute a API na porta 8080 pela IDE (MemoriaApiApplication) ou pelo Maven Wrapper.
+4. Abra o frontend com Live Server no VS Code, começando por frontend/Home/index.html.
+
+INTEGRACOES FEITAS
+- Jogo busca animais em GET /api/animais (nao usa mais animais.json).
+- Login envia POST /api/usuarios/login e guarda os dados do usuario na sessionStorage.
+- Tela inicial consulta GET /api/ranking e mostra os 10 primeiros.
+- Ao vencer, envia POST /api/ranking com usuarioId, dificuldade, tempo e tentativas.
+
+IMPORTANTE
+- O banco SQL cadastra um animal chamado Logo; o jogo o ignora. Os outros 18 animais precisam estar cadastrados.
+- Os arquivos de imagem devem existir na pasta frontend/img e ter nomes correspondentes aos registros (ex.: Cachorro.png). O codigo utiliza o nome do arquivo armazenado no campo animal_img. Se seu SQL estiver usando caminhos como imagens/cachorro.png, ajuste os nomes para corresponder aos arquivos existentes ou altere o caminho em Game/script.js.
+- O endpoint de login foi adicionado para compatibilidade com a tabela atual, que armazena a senha em texto puro. Isso NAO e seguro para producao. Antes de publicar, implemente hash BCrypt e autenticacao adequada.
+- A API ja libera CORS para testes locais.
+- Para criar usuarios, use POST /api/usuarios via Swagger ou outra ferramenta; a tela de cadastro ainda nao existe no frontend.
+
+ENDPOINTS PRINCIPAIS
+GET  http://localhost:8080/api/animais
+POST http://localhost:8080/api/usuarios/login
+GET  http://localhost:8080/api/ranking
+POST http://localhost:8080/api/ranking

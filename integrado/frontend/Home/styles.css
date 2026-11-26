@@ -116,3 +116,36 @@ main {
 #areaRanking li {
     margin: 6px 0;
 }
+
+
+/* Acesso aos recordes pessoais */
+html {
+    min-height: 100%;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.btn-recordes {
+    width: 200px;
+    min-height: 52px;
+    margin: 8px auto 0;
+    padding: 10px 18px;
+    border-radius: 15px;
+    background-color: #ffc629;
+    color: #333;
+    font-family: Fredoka, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.btn-recordes:hover {
+    transform: translateY(-2px);
+    background-color: #f2b900;
+}

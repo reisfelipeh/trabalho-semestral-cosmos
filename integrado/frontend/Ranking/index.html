@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus recordes - Jogo da Memória</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="../Home/index.html" aria-label="Voltar para o início">
+            <img class="logo" src="../img/Logo.png" alt="Jogo da Memória">
+        </a>
+    </header>
+
+    <main>
+        <div class="cabecalho">
+            <h1>Meus recordes</h1>
+            <p>Acompanhe seus melhores resultados!</p>
+            <div id="nomeUsuario" class="nome-usuario"></div>
+        </div>
+
+        <section id="mensagem" class="mensagem" aria-live="polite">
+            Carregando seus recordes...
+        </section>
+
+        <section id="recordes" class="recordes escondido" aria-label="Recordes por dificuldade">
+            <article class="cartao-recorde facil">
+                <div class="icone">★</div>
+                <h2>Fácil</h2>
+                <p class="descricao">Seu melhor resultado no nível fácil</p>
+                <div class="dados">
+                    <div class="dado">
+                        <span class="rotulo">Melhor tempo</span>
+                        <strong id="tempo-facil">--:--</strong>
+                    </div>
+                    <div class="dado">
+                        <span class="rotulo">Menos tentativas</span>
+                        <strong id="tentativas-facil">--</strong>
+                    </div>
+                </div>
+                <p class="atualizado" id="atualizado-facil"></p>
+            </article>
+
+            <article class="cartao-recorde medio">
+                <div class="icone">◆</div>
+                <h2>Médio</h2>
+                <p class="descricao">Seu melhor resultado no nível médio</p>
+                <div class="dados">
+                    <div class="dado">
+                        <span class="rotulo">Melhor tempo</span>
+                        <strong id="tempo-medio">--:--</strong>
+                    </div>
+                    <div class="dado">
+                        <span class="rotulo">Menos tentativas</span>
+                        <strong id="tentativas-medio">--</strong>
+                    </div>
+                </div>
+                <p class="atualizado" id="atualizado-medio"></p>
+            </article>
+
+            <article class="cartao-recorde dificil">
+                <div class="icone">✦</div>
+                <h2>Difícil</h2>
+                <p class="descricao">Seu melhor resultado no nível difícil</p>
+                <div class="dados">
+                    <div class="dado">
+                        <span class="rotulo">Melhor tempo</span>
+                        <strong id="tempo-dificil">--:--</strong>
+                    </div>
+                    <div class="dado">
+                        <span class="rotulo">Menos tentativas</span>
+                        <strong id="tentativas-dificil">--</strong>
+                    </div>
+                </div>
+                <p class="atualizado" id="atualizado-dificil"></p>
+            </article>
+        </section>
+
+        <a class="voltar" href="../Home/index.html">Voltar para o início</a>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="ranking.js"></script>
+</body>
+</html>

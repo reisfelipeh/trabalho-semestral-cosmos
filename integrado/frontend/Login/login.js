@@ -12,5 +12,5 @@ document.getElementById("formLogin").addEventListener("submit", async (event) =>
         });
         sessionStorage.setItem("usuario", JSON.stringify(usuario));
         window.location.href = "../Home/index.html";
-    } catch (erro) { mensagem.textContent = erro.message; }
+    } catch (erro) { mensagem.textContent = "usuario ou senha incorretas"; }
 });

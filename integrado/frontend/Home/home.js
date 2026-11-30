@@ -1,7 +1,9 @@
 const areaUsuario = document.getElementById("areaUsuario");
 const usuario = usuarioLogado();
 if (usuario) {
-    areaUsuario.innerHTML = `<p>Bem-vindo, ${escapar(usuario.nome)}!</p><button id="sair">Sair</button>`;
+    areaUsuario.innerHTML = `<button id="sair">Sair</button>`;
+    document.getElementById("sair").addEventListener("click", () => { sessionStorage.removeItem("usuario"); location.reload(); });
+    nomeUsuario.innerHTML = `<p> ${escapar(usuario.nome)}</p>`;
     document.getElementById("sair").addEventListener("click", () => { sessionStorage.removeItem("usuario"); location.reload(); });
 }
 function escapar(valor) { const div = document.createElement("div"); div.textContent = valor ?? ""; return div.innerHTML; }
